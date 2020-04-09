@@ -1,4 +1,4 @@
-Welcome to the curses-GraphQl wiki!
+`Welcome to the curses-GraphQl wiki!
 
 # Para ver todos los estudiantes
 {
@@ -109,5 +109,5 @@ mutation borrarCurso($curso: ID!){
 {
   "curso": "4"
 }
-
+`
 
