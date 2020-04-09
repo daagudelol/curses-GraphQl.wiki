@@ -1,19 +1,19 @@
 `Welcome to the curses-GraphQl wiki!
 
 # Para ver todos los estudiantes
-{
-  estudiantes{
-    id
-    name
-    email
-    website
-    courses{
-      id
-      title
+`{`
+  `estudiantes{`
+    `id`
+    `name`
+    `email`
+    `website`
+    `courses{`
+      `id`
+      `title`
     
-    }
-  }
-}
+    `}`
+  `}`
+`}`
 
 # Para ver un estudiante
 {
